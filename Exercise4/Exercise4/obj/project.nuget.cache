@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "JgYhThgw89w=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\anmol\\source\\repos\\Exercise4\\Exercise4\\Exercise4.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\anmol\\.nuget\\packages\\microsoft.visualstudio.azure.containers.tools.targets\\1.24.2-preview.1\\microsoft.visualstudio.azure.containers.tools.targets.1.24.2-preview.1.nupkg.sha512"
+  ],
+  "logs": []
+}
