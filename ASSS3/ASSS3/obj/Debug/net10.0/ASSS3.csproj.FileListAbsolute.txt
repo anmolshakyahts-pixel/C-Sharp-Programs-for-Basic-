@@ -1,0 +1,16 @@
+C:\Users\anmol\source\repos\ASSS3\ASSS3\bin\Debug\net10.0\ASSS3.exe
+C:\Users\anmol\source\repos\ASSS3\ASSS3\bin\Debug\net10.0\ASSS3.deps.json
+C:\Users\anmol\source\repos\ASSS3\ASSS3\bin\Debug\net10.0\ASSS3.runtimeconfig.json
+C:\Users\anmol\source\repos\ASSS3\ASSS3\bin\Debug\net10.0\ASSS3.runtimeconfig.dev.json
+C:\Users\anmol\source\repos\ASSS3\ASSS3\bin\Debug\net10.0\ASSS3.dll
+C:\Users\anmol\source\repos\ASSS3\ASSS3\bin\Debug\net10.0\ASSS3.pdb
+C:\Users\anmol\source\repos\ASSS3\ASSS3\obj\Debug\net10.0\ASSS3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\anmol\source\repos\ASSS3\ASSS3\obj\Debug\net10.0\ASSS3.AssemblyInfoInputs.cache
+C:\Users\anmol\source\repos\ASSS3\ASSS3\obj\Debug\net10.0\ASSS3.AssemblyInfo.cs
+C:\Users\anmol\source\repos\ASSS3\ASSS3\obj\Debug\net10.0\ASSS3.csproj.CoreCompileInputs.cache
+C:\Users\anmol\source\repos\ASSS3\ASSS3\obj\Debug\net10.0\ASSS3.dll
+C:\Users\anmol\source\repos\ASSS3\ASSS3\obj\Debug\net10.0\refint\ASSS3.dll
+C:\Users\anmol\source\repos\ASSS3\ASSS3\obj\Debug\net10.0\ASSS3.pdb
+C:\Users\anmol\source\repos\ASSS3\ASSS3\obj\Debug\net10.0\ASSS3.genruntimeconfig.cache
+C:\Users\anmol\source\repos\ASSS3\ASSS3\obj\Debug\net10.0\ref\ASSS3.dll
+C:\Users\anmol\source\repos\ASSS3\ASSS3\obj\Debug\net10.0\ASSS3.csproj.Up2Date
