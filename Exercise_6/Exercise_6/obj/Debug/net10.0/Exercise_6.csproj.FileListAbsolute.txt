@@ -1,0 +1,16 @@
+C:\Users\anmol\source\repos\Exercise_6\Exercise_6\bin\Debug\net10.0\Exercise_6.exe
+C:\Users\anmol\source\repos\Exercise_6\Exercise_6\bin\Debug\net10.0\Exercise_6.deps.json
+C:\Users\anmol\source\repos\Exercise_6\Exercise_6\bin\Debug\net10.0\Exercise_6.runtimeconfig.json
+C:\Users\anmol\source\repos\Exercise_6\Exercise_6\bin\Debug\net10.0\Exercise_6.runtimeconfig.dev.json
+C:\Users\anmol\source\repos\Exercise_6\Exercise_6\bin\Debug\net10.0\Exercise_6.dll
+C:\Users\anmol\source\repos\Exercise_6\Exercise_6\bin\Debug\net10.0\Exercise_6.pdb
+C:\Users\anmol\source\repos\Exercise_6\Exercise_6\obj\Debug\net10.0\Exercise_6.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\anmol\source\repos\Exercise_6\Exercise_6\obj\Debug\net10.0\Exercise_6.AssemblyInfoInputs.cache
+C:\Users\anmol\source\repos\Exercise_6\Exercise_6\obj\Debug\net10.0\Exercise_6.AssemblyInfo.cs
+C:\Users\anmol\source\repos\Exercise_6\Exercise_6\obj\Debug\net10.0\Exercise_6.csproj.CoreCompileInputs.cache
+C:\Users\anmol\source\repos\Exercise_6\Exercise_6\obj\Debug\net10.0\Exercise_6.dll
+C:\Users\anmol\source\repos\Exercise_6\Exercise_6\obj\Debug\net10.0\refint\Exercise_6.dll
+C:\Users\anmol\source\repos\Exercise_6\Exercise_6\obj\Debug\net10.0\Exercise_6.pdb
+C:\Users\anmol\source\repos\Exercise_6\Exercise_6\obj\Debug\net10.0\Exercise_6.genruntimeconfig.cache
+C:\Users\anmol\source\repos\Exercise_6\Exercise_6\obj\Debug\net10.0\ref\Exercise_6.dll
+C:\Users\anmol\source\repos\Exercise_6\Exercise_6\obj\Debug\net10.0\Exercise_6.csproj.Up2Date
